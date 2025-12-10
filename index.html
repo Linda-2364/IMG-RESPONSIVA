@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Responsive Moderna</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo decorativo -->
+    <div class="background-blur"></div>
+    <div class="particles-container"></div>
+    
+    <div class="container">
+        <!-- Header con efectos -->
+        <header class="main-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-camera-retro"></i>
+                    <span>PixelGallery</span>
+                </div>
+                <h1 class="title">Galería <span class="highlight">Responsive</span></h1>
+                <p class="subtitle">Grid con auto-fit y minmax • Diseño moderno y fluido</p>
+            </div>
+        </header>
+
+        <!-- Galería -->
+        <div class="gallery" id="gallery">
+            <!-- Item 1 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop&auto=format" alt="Montaña">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-mountain"></i> Naturaleza
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-mountain"></i> Paisaje
+                    </div>
+                    <h3 class="item-title">Cumbres Nevadas</h3>
+                    <p class="item-description">Majestuosas montañas con picos cubiertos de nieve eterna.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Hoy
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 245
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&h=400&fit=crop&auto=format" alt="Bosque">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-tree"></i> Bosque
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-tree"></i> Naturaleza
+                    </div>
+                    <h3 class="item-title">Bosque Encantado</h3>
+                    <p class="item-description">Senderos entre árboles centenarios y luz filtrada.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Ayer
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 189
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&h=400&fit=crop&auto=format" alt="Ciudad">
+                    <div class="image-overlay"></div>
+                    <div class="badge badge-urban">
+                        <i class="fas fa-city"></i> Urbano
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-city"></i> Ciudad
+                    </div>
+                    <h3 class="item-title">Metrópolis Nocturna</h3>
+                    <p class="item-description">Rascacielos iluminados contra el cielo oscuro.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Esta semana
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 312
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&h=400&fit=crop&auto=format" alt="Lago">
+                    <div class="image-overlay"></div>
+                    <div class="badge badge-water">
+                        <i class="fas fa-water"></i> Agua
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-water"></i> Lago
+                    </div>
+                    <h3 class="item-title">Espejo de Agua</h3>
+                    <p class="item-description">Reflejos perfectos de montañas en aguas cristalinas.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Hoy
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 156
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&h=400&fit=crop&auto=format" alt="Carretera">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-road"></i> Aventura
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-road"></i> Carretera
+                    </div>
+                    <h3 class="item-title">Camino Infinito</h3>
+                    <p class="item-description">Carretera serpenteante a través de paisajes majestuosos.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Esta semana
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 278
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop&auto=format" alt="Tecnología">
+                    <div class="image-overlay"></div>
+                    <div class="badge badge-tech">
+                        <i class="fas fa-microchip"></i> Tech
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-laptop-code"></i> Tecnología
+                    </div>
+                    <h3 class="item-title">Red Digital</h3>
+                    <p class="item-description">Circuitos y conexiones en el mundo digital.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Reciente
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 421
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=400&fit=crop&auto=format" alt="Bosque">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-hiking"></i> Sendero
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-hiking"></i> Trekking
+                    </div>
+                    <h3 class="item-title">Sendero del Bosque</h3>
+                    <p class="item-description">Camino natural entre la vegetación exuberante.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Ayer
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 192
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600&h=400&fit=crop&auto=format" alt="Playa">
+                    <div class="image-overlay"></div>
+                    <div class="badge badge-water">
+                        <i class="fas fa-umbrella-beach"></i> Playa
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-umbrella-beach"></i> Costa
+                    </div>
+                    <h3 class="item-title">Arena Dorada</h3>
+                    <p class="item-description">Playas tropicales con aguas turquesas cristalinas.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Hoy
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 345
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=600&h=400&fit=crop&auto=format" alt="Atardecer">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-sun"></i> Golden Hour
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-sun"></i> Atardecer
+                    </div>
+                    <h3 class="item-title">Ocaso Dorado</h3>
+                    <p class="item-description">Los últimos rayos del sol pintan el cielo de naranja.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Esta tarde
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 267
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=600&h=400&fit=crop&auto=format" alt="Mar">
+                    <div class="image-overlay"></div>
+                    <div class="badge badge-water">
+                        <i class="fas fa-water"></i> Océano
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-water"></i> Mar
+                    </div>
+                    <h3 class="item-title">Océano Infinito</h3>
+                    <p class="item-description">Horizonte azul donde el cielo se encuentra con el mar.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Reciente
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 198
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 11 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1465146633011-14f8e0781093?w=600&h=400&fit=crop&auto=format" alt="Flores">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-seedling"></i> Jardín
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-seedling"></i> Flores
+                    </div>
+                    <h3 class="item-title">Jardín Primaveral</h3>
+                    <p class="item-description">Explosión de colores en un jardín florecido.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Esta semana
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 234
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 12 -->
+            <div class="gallery-item">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600&h=400&fit=crop&auto=format" alt="Montaña Nevada">
+                    <div class="image-overlay"></div>
+                    <div class="badge">
+                        <i class="fas fa-snowflake"></i> Invierno
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="category">
+                        <i class="fas fa-snowflake"></i> Nieve
+                    </div>
+                    <h3 class="item-title">Picos Blancos</h3>
+                    <p class="item-description">Montañas cubiertas de nieve prístina bajo cielos azules.</p>
+                    <div class="meta">
+                        <span class="meta-item">
+                            <i class="far fa-calendar"></i> Reciente
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-heart"></i> 176
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>PixelGallery</h4>
+                    <p>Galería responsive con diseño moderno y efectos visuales.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Características</h4>
+                    <ul>
+                        <li>Grid CSS Responsive</li>
+                        <li>Efectos Hover Modernos</li>
+                        <li>Diseño Mobile-First</li>
+                        <li>Tipografía Fluid</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Estadísticas</h4>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Imágenes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2,910</span>
+                            <span class="stat-label">Likes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Categorías</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 PixelGallery | Diseño responsive con ❤️</p>
+                <p class="tech-badge">
+                    <i class="fas fa-code"></i> CSS Grid • Flexbox • Clamp()
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
